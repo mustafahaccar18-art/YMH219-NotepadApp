@@ -45,5 +45,5 @@ This project is a **C# / .NET Windows Forms** desktop notepad application that a
 - `notlar.json` is created in the application's execution directory.
 
 ## Student Information
-- **Full Name:** [Your Full Name]
-- **Student Number:** [Your Student Number]
+- **Full Name:** [mustafa haccar]
+- **Student Number:** [250541623]
